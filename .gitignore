@@ -1,0 +1,27 @@
+# Archivos de IDE y Gradle
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Archivos de firma y keystore
+*.keystore
+*.jks
+keystore.properties
+signing.properties
+
+# Firebase (no publiques tu google-services real)
+app/google-services.json
+
+# Configs específicas de usuario
+*.env
